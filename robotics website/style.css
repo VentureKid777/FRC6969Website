@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    min-height: 100vh;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+nav{
+    background-color: aqua;
+    box-shadow: 3px 3px 5px rgba(0,0,0,0.1);
+    background-image: url(gearsBackgroundCrop.png);
+    background-repeat:no-repeat;
+    background-size:cover;
+    padding-bottom: 3vh;
+}
+
+nav ul{
+    width:100%;
+    height:fit-content;
+    list-style:none;
+    display:flex;
+    justify-content:flex-end;
+    align-items: center;
+}
+
+nav li{
+    height:50px;
+}
+
+nav a{
+    height:100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: rgb(255, 255, 255);
+}
+
+nav img{
+    block-size:80%;
+}
+
+nav li:first-child{/*changes properties of the first element*/
+    margin-right:auto;
+}
+
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 20vh;
+    z-index: 999;
+    background-color: rgba(0, 255, 255,.2);
+    backdrop-filter: blur(10px);
+    box-shadow: -10px 0 10px rgba(0,0,0,0.1);
+    display:none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.sidebar li{
+    width:100%;
+    text-size-adjust: inherit;
+}
+
+.top{
+    display:flex;
+    justify-content: center;
+    gap: 3vw;
+}
+
+.top header{
+    font-size: 5vw;
+    text-align: center;
+    font-family: 'Iceberg';
+}
+
+.top img{
+    block-size: 14vw;
+}
+
+#upper{
+    color:#b7b7b7;
+}
+
+#lower{
+    color:#f1c232;
+}
+
+footer{
+    background-color:whitesmoke;
+    display:flex;
+    list-style: none;
+    justify-content: center;
+    flex-direction: row;
+    background-image: linear-gradient(to bottom, white,whitesmoke);
+}
+
+footer ul{
+    bottom:0;
+    display:flex;
+    list-style: none;
+    justify-content: center;
+    padding: 3vh 3vw;
+    align-items: center;
+}
+
+footer li{
+    padding: 0 5vw;
+    font-size: large;
+    display: flex;
+    align-items: center;
+    color:#b7b7b7;
+    font-weight: bold;
+}
+
+footer a{
+    width: auto;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    border: 8px solid lightskyblue;
+    border-radius: 3px;
+    background-color: lightskyblue;
+    color: white;
+    font-size: small;
+}
+
+.clickable:hover{
+    transform:scale(110%);
+}
+
+#main{
+    display:flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+#main section{
+    width: 50%;
+    align-items: center;
+    padding-bottom: 10vh;
+    justify-content: center;
+    text-align: center;
+}
